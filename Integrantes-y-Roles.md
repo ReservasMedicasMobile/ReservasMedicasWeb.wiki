@@ -1,11 +1,16 @@
 **Scrum Master:**
-Arias Jon Jonathan Arias: Mail: [jonjonathanarias1@gmail.com](mailto:jonjonathanarias1@gmail.com) / Usuario de GitHub: jonjonathanarias
+**Arias Jon Jonathan Arias**: Mail: [jonjonathanarias1@gmail.com](mailto:jonjonathanarias1@gmail.com) / Usuario de GitHub: jonjonathanarias
 
-Developer Team:
+**Developer Team:**
 
-Mónica Antich - Mail: [moniantich@gmail.com](mailto:moniantich@gmail.com) / Usuario de GitHub: MonicaAntich
-Florencia Maldonado - Mail: [flor_maldonado13@hotmail.com](mailto:flor_maldonado13@hotmail.com) / Usuario de GitHub: MaldonF
-Daniel Alejandro Segall - Mail: [segalldaniel60@gmail.com](mailto:segalldaniel60@gmail.com) / Usuario de GitHub: pupaycleo
-Leandro Santiago - Mail: [leandro.s.cba@gmail.com](mailto:leandro.s.cba@gmail.com) / Usuario de GitHub: leandros1793
-Matias Sorrentino - Mail: [sorrentino.matias@hotmail.com](mailto:sorrentino.matias@hotmail.com) / Usuario de GitHub: matiassorrentino
-Luis Alejo Lucero - Mail: [elalejo111@gmail.com](mailto:elalejo111@gmail.com) / Usuario de GitHub: alejo11lucero
+**Mónica Antich** - Mail: [moniantich@gmail.com](mailto:moniantich@gmail.com) / Usuario de GitHub: MonicaAntich
+
+**Maldonado Florencia **- Mail: [flor_maldonado13@hotmail.com](mailto:flor_maldonado13@hotmail.com) / Usuario de GitHub: MaldonF
+
+**Daniel Alejandro Segall** - Mail: [segalldaniel60@gmail.com](mailto:segalldaniel60@gmail.com) / Usuario de GitHub: pupaycleo
+
+**Leandro Santiago** - Mail: [leandro.s.cba@gmail.com](mailto:leandro.s.cba@gmail.com) / Usuario de GitHub: leandros1793
+
+**Matias Sorrentino** - Mail: [sorrentino.matias@hotmail.com](mailto:sorrentino.matias@hotmail.com) / Usuario de GitHub: matiassorrentino
+
+**Luis Alejo Lucero** - Mail: [elalejo111@gmail.com](mailto:elalejo111@gmail.com) / Usuario de GitHub: alejo11lucero
