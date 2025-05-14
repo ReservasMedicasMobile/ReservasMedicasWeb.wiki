@@ -5,7 +5,7 @@
 
 **Mónica Antich** - Mail: [moniantich@gmail.com](mailto:moniantich@gmail.com) / Usuario de GitHub: MonicaAntich
 
-**Maldonado Florencia **- Mail: [flor_maldonado13@hotmail.com](mailto:flor_maldonado13@hotmail.com) / Usuario de GitHub: MaldonF
+**Maldonado Florencia**- Mail: [flor_maldonado13@hotmail.com](mailto:flor_maldonado13@hotmail.com) / Usuario de GitHub: MaldonF
 
 **Daniel Alejandro Segall** - Mail: [segalldaniel60@gmail.com](mailto:segalldaniel60@gmail.com) / Usuario de GitHub: pupaycleo
 
