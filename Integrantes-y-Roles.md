@@ -1,4 +1,5 @@
 Scrum Master:
+
 **Arias Jon Jonathan Arias**: Mail: [jonjonathanarias1@gmail.com](mailto:jonjonathanarias1@gmail.com) / Usuario de GitHub: jonjonathanarias
 
 Developer Team:
