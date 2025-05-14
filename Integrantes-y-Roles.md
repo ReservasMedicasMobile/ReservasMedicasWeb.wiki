@@ -1,7 +1,7 @@
-**Scrum Master:**
+Scrum Master:
 **Arias Jon Jonathan Arias**: Mail: [jonjonathanarias1@gmail.com](mailto:jonjonathanarias1@gmail.com) / Usuario de GitHub: jonjonathanarias
 
-**Developer Team:**
+Developer Team:
 
 **Mónica Antich** - Mail: [moniantich@gmail.com](mailto:moniantich@gmail.com) / Usuario de GitHub: MonicaAntich
 
