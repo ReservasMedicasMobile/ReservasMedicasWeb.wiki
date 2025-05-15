@@ -1,0 +1,1 @@
+[Documento IEEE 830](https://github.com/ReservasMedicasMobile/ReservasMedicasFinal2025/wiki/Documento-IEEE%E2%80%90830)
